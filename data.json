@@ -497,7 +497,7 @@
     },
     {
       "name": "Deus Ex: Mankind Divided",
-      "amount": 1,
+      "amount": 2,
       "contributors": []
     },
     {
@@ -776,11 +776,6 @@
       "contributors": []
     },
     {
-      "name": "ETRIAN ODYSSEY HD",
-      "amount": 1,
-      "contributors": []
-    },
-    {
       "name": "ETRIAN ODYSSEY 2 HD",
       "amount": 1,
       "contributors": []
@@ -857,7 +852,7 @@
     },
     {
       "name": "Legend of Grimrock 2",
-      "amount": 3,
+      "amount": 4,
       "contributors": []
     },
     {
@@ -922,6 +917,16 @@
     },
     {
       "name": "Dishonored 2",
+      "amount": 1,
+      "contributors": []
+    },
+    {
+      "name": "Divinity Original Sin 2",
+      "amount": 1,
+      "contributors": []
+    },
+    {
+      "name": "South Park: The Fractured but Whole",
       "amount": 1,
       "contributors": []
     }
